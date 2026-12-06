@@ -199,3 +199,18 @@ Deliverables:
 - Every release has migration notes, rollback instructions and owner.
 - No production or domain change without explicit approval.
 - Never combine a database schema migration and destructive data rewrite in one unreviewed deployment.
+
+
+## Cross-cutting experience and agent-readiness work (schedule after Phase 0 foundation)
+
+These workstreams apply across phases and must not delay the first catalog slice:
+
+- **Frontend architecture spike:** evaluate TanStack Start for interactive app routes while retaining Astro/EmDash for editorial publishing until a measured decision is made.
+- **Design system:** evaluate Effect UI; create an original RedNote-inspired discovery/social-commerce theme with tenant tokens, RTL/LTR parity and moderation controls.
+- **Build tooling:** test Rolldown compatibility and keep a supported bundler fallback. Rust/WASM (.rs) is optional and requires profiling evidence.
+- **SEO graph:** aggregate Yoast-imported and native metadata/schema into one deduplicated, validated schema.org graph.
+- **Agent discovery:** expose Cloudflare-style public Markdown and index endpoints from authorized TanStack Start server routes.
+- **Medicine price transparency:** plan a TrumpRx-like price comparison/savings discovery vertical, gated by verified sources, licensed partners, privacy review and jurisdictional legal approval.
+- **Profile update:** “اپدیت مبینا 3030 profile” remains unscoped; clarify the exact profile, owner, source and authorized fields before implementation.
+
+Detailed requirements and acceptance checks: `EXPERIENCE-SEO-AGENTS.md`.
