@@ -232,3 +232,30 @@ Use a separate x402 adapter/gateway for selected paid APIs, agent data products 
 Official Cloudflare protocol references:
 - https://developers.cloudflare.com/monetization-gateway/x402/
 - https://developers.cloudflare.com/agents/tools/payments/x402/
+
+
+## Frontend application, design system and build toolchain
+
+See `EXPERIENCE-SEO-AGENTS.md` for the full spike and acceptance criteria.
+
+- Evaluate TanStack Start for interactive buyer/seller/operator application routes; retain Astro + EmDash for editorial and marketing until a measured migration decision is approved.
+- Evaluate Effect UI as a component/design-system candidate, subject to exact package identity, license, SSR/runtime compatibility, accessibility and RTL testing.
+- Use an original, tenant-configurable RedNote-inspired discovery feed pattern; do not copy proprietary branding/assets/layouts.
+- Evaluate Rolldown only after testing the selected Vite/TanStack/Cloudflare version matrix. Keep a known-good fallback.
+- Rust/WASM is an optional optimization for profiled bounded workloads, not a second default backend. Commerce authorization, pricing and payment rules remain in the typed domain layer.
+
+## SEO metadata and structured-data aggregation
+
+Create one server-side SEO graph assembler shared by Astro/EmDash, TanStack Start, native commerce and remote WooCommerce adapters. Normalize Yoast metadata when imported or fetched, combine it with authoritative platform entities, deduplicate nodes by stable `@id`, and emit one coherent JSON-LD graph. Validate canonical/hreflang/robots/Open Graph and schema.org Product/Offer/Organization/Article/BreadcrumbList nodes. Never invent reviews, ratings, stock, prices or credentials. Yoast is an interoperable source, not a mandatory runtime dependency for native tenants.
+
+## Agent-readable Markdown surface
+
+Implement Cloudflare-style `/llms.txt`, `/llms-full.txt`, `/index.json`, per-resource Markdown and optional `Accept: text/markdown` negotiation through TanStack Start server routes or shared server handlers. Generate from authorized server read models, not client DOM. Enforce tenant and publication visibility; exclude private profiles, orders, addresses, messages, credentials and unpublished listings. Add deterministic output, cache invalidation, attribution/freshness metadata and automated leakage tests.
+
+## Specialist price-transparency vertical
+
+A TrumpRx-inspired medicine price discovery feature is a separately governed comparison/discovery experience, not a prescription marketplace by default. Display verified source, timestamp, eligibility and geographic availability; route fulfillment to licensed providers. No diagnosis, prescription issuance or therapeutic recommendations. Keep disabled until jurisdictional legal review, provider verification, data quality and privacy gates are passed.
+
+## Profile requirement awaiting clarification
+
+The phrase “اپدیت مبینا 3030 profile” is retained as an unresolved requirement in `EXPERIENCE-SEO-AGENTS.md`. Do not modify a real profile until the exact subject, owner, source, requested fields and authorization are confirmed.
