@@ -132,3 +132,35 @@ Must never mark a gate passed without actual test output. Keep preview separate 
 - Fediverse: activitypub-federation-engineer + trust-safety-operations-engineer.
 - x402: payment-ledger-security-engineer + cloudflare-platform-engineer.
 - AI campaign assets: ai-media-production-engineer + product owner/editor approval.
+
+
+### tanstack-start-application-engineer
+Use for:
+- interactive buyer/seller/operator routes, server loaders/actions, SSR, session boundaries and Cloudflare deployment;
+- deciding which routes belong in TanStack Start versus Astro/EmDash.
+Must produce: runtime/version matrix, route ownership map, auth threat model, SSR and Cloudflare adapter tests, performance budget and rollback/fallback plan.
+
+### design-system-and-social-commerce-engineer
+Use for:
+- Effect UI evaluation, tenant theme tokens, RedNote-inspired discovery/feed patterns, responsive cards, RTL/LTR and accessibility.
+Must produce: exact dependency/license audit, design tokens, original component inventory, keyboard/screen-reader/reduced-motion tests, moderation/report UX and no-brand-copy review.
+
+### frontend-build-toolchain-engineer
+Use for:
+- Rolldown/Vite compatibility, build reproducibility, bundle analysis and optional Rust/WASM modules.
+Must produce: pinned version matrix, clean CI builds, SSR smoke tests, benchmark evidence for Rust, supply-chain review and a documented fallback.
+
+### seo-schema-graph-engineer
+Use for:
+- Yoast metadata ingestion, native SEO, canonical/hreflang, Open Graph and schema.org graph aggregation.
+Must produce: field mapping, stable @id strategy, duplicate-node detection, JSON-LD validation, source precedence rules and crawl regression tests.
+
+### agent-markdown-discovery-engineer
+Use for:
+- Cloudflare-style llms.txt, Markdown routes, index.json and agent-readable public content in TanStack Start.
+Must produce: endpoint inventory, authorized server-side serializers, freshness/cache rules, tenant visibility tests, privacy leakage tests and crawler policy.
+
+### medicine-price-transparency-engineer
+Use for:
+- a TrumpRx-inspired medicine price comparison/savings discovery experience.
+Must produce: jurisdiction/legal gate, licensed provider/source verification, price provenance and freshness, eligibility disclosures, privacy threat model and explicit exclusion of diagnosis/prescribing unless separately approved.
