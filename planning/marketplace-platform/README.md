@@ -49,3 +49,15 @@ These are product domains, not one universal transaction type. Share identity, m
 - WooCommerce is both a migration source and a supported external headless backend. A tenant may keep WooCommerce as its system of record while the white-label storefront runs on a separate domain; see WOOCOMMERCE-MIGRATION.md.
 - Do not promise full compatibility with every third-party WooCommerce extension. Port the capabilities in WOOCOMMERCE-MIGRATION.md and provide versioned import/export and backend-connector adapters.
 - No production deployment, custom-domain change or DNS change without explicit approval.
+
+
+## Additional cross-cutting plans
+
+Read `EXPERIENCE-SEO-AGENTS.md` for:
+- TanStack Start interactive app evaluation alongside Astro + EmDash editorial;
+- Effect UI evaluation, original RedNote-inspired social-commerce theme and RTL/LTR design tokens;
+- Rolldown compatibility and optional benchmark-driven Rust/WASM;
+- TrumpRx-inspired medicine price transparency with legal/provider/privacy release gates;
+- Yoast + native schema.org graph aggregation;
+- Cloudflare-style Markdown/agent discovery endpoints for TanStack Start;
+- unresolved “اپدیت مبینا 3030 profile” requirement, which must be clarified before action.
